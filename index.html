@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Shxkib!</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg,#16002c,#641078,#e04b91);
+  color: white;
+  font-family: Arial,sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 25px 0;
+  overflow-x: hidden;
+}
+
+.card {
+  width: 90%;
+  max-width: 430px;
+  padding: 30px 22px;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 25px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 35px #ff70c0;
+  z-index: 2;
+}
+
+.cake {
+  font-size: 75px;
+  animation: bounce 2s infinite;
+}
+
+h1 {
+  font-size: 2.4rem;
+  color: #ffe3f3;
+  text-shadow: 0 0 15px #ff70c0;
+  margin: 15px 0;
+}
+
+h2 {
+  color: #ffd5eb;
+  margin: 20px 0 12px;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+button {
+  background: #ff69ad;
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 30px;
+  font-size: 16px;
+  margin-top: 15px;
+  cursor: pointer;
+  box-shadow: 0 0 15px #ff69ad;
+}
+
+#surprise {
+  display: none;
+  margin-top: 25px;
+  animation: appear 1.5s;
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  animation: float 7s linear infinite;
+  pointer-events: none;
+}
+
+.footer {
+  margin-top: 25px;
+  color: #ffd5eb;
+  font-style: italic;
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+  }
+}
+
+@keyframes bounce {
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes appear {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <div class="cake">🎂</div>
+
+  <h1>Happy Birthday!</h1>
+  <h2>Dear Shxkib ❤️</h2>
+
+  <p>
+    Today isn't just another day.
+    It's the day someone wonderful came into this world.
+    And I just wanted to make sure you know how much
+    your existence deserves to be celebrated.
+  </p>
+
+  <button onclick="openSurprise()">
+    Open Your Birthday Wishes 🎁
+  </button>
+
+  <div id="surprise">
+
+    <h2>Some Words From Me ❤️</h2>
+
+    <p>
+      First of all, HAPPY BIRTHDAY BROTHER! 🥳
+      I hope this new chapter of your life brings you
+      everything you've been wishing for.
+    </p>
+
+    <p>
+      May your days be filled with laughter,
+      your heart with peace, and your life with
+      countless reasons to smile.
+    </p>
+
+    <p>
+      I wish you success in everything you pursue.
+      May every obstacle teach you something,
+      every failure make you stronger,
+      and every achievement remind you
+      how far you've come.
+    </p>
+
+    <p>
+      Never let the difficult days convince you
+      that beautiful days aren't waiting ahead.
+      Keep moving forward and never stop believing
+      in yourself.
+    </p>
+
+    <p>
+      I hope you meet wonderful people,
+      create unforgettable memories,
+      travel to places you've always dreamed of,
+      and experience happiness beyond expectations.
+    </p>
+
+    <p>
+      Thank you for being you, bro.
+      I genuinely wish nothing but the best for you.
+      May this year be kinder, brighter,
+      and more memorable than the last.
+    </p>
+
+    <p>
+      Stay healthy, stay happy, keep smiling,
+      and never lose that unique version of yourself.
+    </p>
+
+    <h2>One Last Wish 🌹</h2>
+
+    <p>
+      May the universe be generous to you.
+      May your dreams find their way into reality,
+      and may you always have a reason to be proud
+      of the person you're becoming.
+    </p>
+
+    <h1>HAPPY BIRTHDAY SHXKIB! 🎉</h1>
+
+    <p>
+      With lots of respect and brotherhood,<br>
+      From your bro. ❤️
+    </p>
+
+  </div>
+
+  <div class="footer">
+    Made with love, just for you.
+  </div>
+
+</div>
+
+<script>
+function openSurprise() {
+  document.getElementById("surprise").style.display = "block";
+  document.querySelector("button").style.display = "none";
+}
+
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = ["❤️","💗","💖","✨","🌸","🎉"][
+    Math.floor(Math.random()*6)
+  ];
+
+  heart.style.left = Math.random()*100 + "vw";
+  heart.style.fontSize = (15+Math.random()*25)+"px";
+  heart.style.animationDuration = (4+Math.random()*5)+"s";
+
+  document.body.appendChild(heart);
+
+  setTimeout(()=>heart.remove(),9000);
+}
+
+setInterval(createHeart,500);
+</script>
+
+</body>
+</html>
